@@ -1,18 +1,3 @@
-# spot-map-search — 位置情報探索アプリ
-
-CSVでインポートした約200件の観光スポットを、地図上で探索できるWebアプリケーションです。
-
-- スポットを地図にマーカー表示(クラスタリング対応)し、地図の表示範囲と連動するリストを表示
-- 地図中心を基準にした「半径N km以内」のスポット検索(半径はスライダーで1〜50km)
-- 地図中心地点の住所を常時表示(逆ジオコーディング、サーバーサイドキャッシュ付き)
-
-| レイヤー | 技術                                                              |
-| -------- | ----------------------------------------------------------------- |
-| Frontend | Next.js (App Router) + Tailwind CSS + `@vis.gl/react-google-maps` |
-| Backend  | NestJS + TypeORM                                                  |
-| Database | PostgreSQL + PostGIS                                              |
-| Infra    | Docker / Docker Compose                                           |
-
 ## 環境構築
 
 前提: Docker / Docker Compose が利用できること。
